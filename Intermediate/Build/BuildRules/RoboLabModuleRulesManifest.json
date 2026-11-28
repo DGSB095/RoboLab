@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"E:\\Projects\\NTO\\NTO_Game\\RoboLab\\Source\\RoboLab\\RoboLab.Build.cs",
+		"E:\\Projects\\NTO\\NTO_Game\\RoboLab\\Source\\RoboLab.Target.cs",
+		"E:\\Projects\\NTO\\NTO_Game\\RoboLab\\Source\\RoboLabEditor.Target.cs"
+	],
+	"EngineVersion": "5.7.4"
+}

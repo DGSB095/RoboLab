@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "RoboLab",
+			"Path": "..\\Source\\RoboLab.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "RoboLabEditor",
+			"Path": "..\\Source\\RoboLabEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}
